@@ -1,0 +1,12 @@
+/Users/cdgn/my_project/myapp/target/debug/build/egui-wgpu/eefd9a8f73eaad12/out/egui_wgpu-eefd9a8f73eaad12.d: /Users/cdgn/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/egui-wgpu-0.38.1/src/lib.rs /Users/cdgn/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/egui-wgpu-0.38.1/src/renderer.rs /Users/cdgn/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/egui-wgpu-0.38.1/src/setup.rs /Users/cdgn/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/egui-wgpu-0.38.1/src/capture.rs /Users/cdgn/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/egui-wgpu-0.38.1/src/winit.rs /Users/cdgn/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/egui-wgpu-0.38.1/src/egui.wgsl /Users/cdgn/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/egui-wgpu-0.38.1/src/clear.wgsl /Users/cdgn/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/egui-wgpu-0.38.1/src/texture_copy.wgsl
+
+/Users/cdgn/my_project/myapp/target/debug/build/egui-wgpu/eefd9a8f73eaad12/out/libegui_wgpu-eefd9a8f73eaad12.rmeta: /Users/cdgn/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/egui-wgpu-0.38.1/src/lib.rs /Users/cdgn/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/egui-wgpu-0.38.1/src/renderer.rs /Users/cdgn/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/egui-wgpu-0.38.1/src/setup.rs /Users/cdgn/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/egui-wgpu-0.38.1/src/capture.rs /Users/cdgn/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/egui-wgpu-0.38.1/src/winit.rs /Users/cdgn/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/egui-wgpu-0.38.1/src/egui.wgsl /Users/cdgn/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/egui-wgpu-0.38.1/src/clear.wgsl /Users/cdgn/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/egui-wgpu-0.38.1/src/texture_copy.wgsl
+
+/Users/cdgn/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/egui-wgpu-0.38.1/src/lib.rs:
+/Users/cdgn/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/egui-wgpu-0.38.1/src/renderer.rs:
+/Users/cdgn/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/egui-wgpu-0.38.1/src/setup.rs:
+/Users/cdgn/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/egui-wgpu-0.38.1/src/capture.rs:
+/Users/cdgn/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/egui-wgpu-0.38.1/src/winit.rs:
+/Users/cdgn/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/egui-wgpu-0.38.1/src/egui.wgsl:
+/Users/cdgn/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/egui-wgpu-0.38.1/src/clear.wgsl:
+/Users/cdgn/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/egui-wgpu-0.38.1/src/texture_copy.wgsl:

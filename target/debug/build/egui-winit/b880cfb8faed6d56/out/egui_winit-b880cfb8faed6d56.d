@@ -1,0 +1,10 @@
+/Users/cdgn/my_project/myapp/target/debug/build/egui-winit/b880cfb8faed6d56/out/egui_winit-b880cfb8faed6d56.d: /Users/cdgn/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/egui-winit-0.38.1/src/lib.rs /Users/cdgn/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/egui-winit-0.38.1/src/macos_scroll_momentum.rs /Users/cdgn/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/egui-winit-0.38.1/src/clipboard.rs /Users/cdgn/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/egui-winit-0.38.1/src/dropped_file.rs /Users/cdgn/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/egui-winit-0.38.1/src/safe_area.rs /Users/cdgn/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/egui-winit-0.38.1/src/window_settings.rs
+
+/Users/cdgn/my_project/myapp/target/debug/build/egui-winit/b880cfb8faed6d56/out/libegui_winit-b880cfb8faed6d56.rmeta: /Users/cdgn/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/egui-winit-0.38.1/src/lib.rs /Users/cdgn/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/egui-winit-0.38.1/src/macos_scroll_momentum.rs /Users/cdgn/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/egui-winit-0.38.1/src/clipboard.rs /Users/cdgn/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/egui-winit-0.38.1/src/dropped_file.rs /Users/cdgn/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/egui-winit-0.38.1/src/safe_area.rs /Users/cdgn/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/egui-winit-0.38.1/src/window_settings.rs
+
+/Users/cdgn/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/egui-winit-0.38.1/src/lib.rs:
+/Users/cdgn/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/egui-winit-0.38.1/src/macos_scroll_momentum.rs:
+/Users/cdgn/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/egui-winit-0.38.1/src/clipboard.rs:
+/Users/cdgn/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/egui-winit-0.38.1/src/dropped_file.rs:
+/Users/cdgn/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/egui-winit-0.38.1/src/safe_area.rs:
+/Users/cdgn/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/egui-winit-0.38.1/src/window_settings.rs:
